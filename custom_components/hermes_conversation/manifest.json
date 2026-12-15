@@ -1,0 +1,13 @@
+{
+  "domain": "hermes_conversation",
+  "name": "Hermes Conversation",
+  "codeowners": ["@denny99"],
+  "config_flow": true,
+  "dependencies": ["conversation"],
+  "documentation": "https://github.com/denny99/ha-hermes-conversation",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/denny99/ha-hermes-conversation/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,6 @@
+# Pulls in Home Assistant 2026.2.3 (and pytest, pytest-asyncio, aiohttp).
+pytest-homeassistant-custom-component==0.13.316
+# Must match the requirements of homeassistant/components/conversation/manifest.json
+# of the Home Assistant version above — bump them together.
+hassil==3.5.0
+home-assistant-intents==2026.1.28

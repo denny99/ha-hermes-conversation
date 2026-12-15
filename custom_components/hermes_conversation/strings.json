@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hermes Agent verbinden",
+        "description": "URL und API-Key der Hermes-API (API_SERVER_KEY aus der .env von Hermes).",
+        "data": {
+          "url": "URL",
+          "api_key": "API-Key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Hermes ist unter dieser URL nicht erreichbar.",
+      "invalid_auth": "Der API-Key wird abgelehnt.",
+      "unknown": "Unerwartete Antwort von Hermes, siehe Log."
+    },
+    "abort": {
+      "already_configured": "Diese Hermes-Instanz ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Hermes-Optionen",
+        "data": {
+          "timeout": "Maximale Laufzeit eines Laufs (auch im Hintergrund)",
+          "extra_instructions": "Zusätzliche Sprach-Instruktionen",
+          "handoff_seconds": "Aufs Handy übergeben, wenn Hermes so lange schweigt",
+          "notify_service": "Handy-Ziel (Notify-Dienst, z. B. eine Gruppe der Telefone)",
+          "reasoning_effort": "Denkaufwand für einfache Anfragen (Recherchen mind. medium, Geschichten high)"
+        }
+      }
+    }
+  }
+}

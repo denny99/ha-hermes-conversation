@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes_conversation"
+# Placeholder — the real version is maintained by python-semantic-release in
+# custom_components/hermes_conversation/manifest.json. This pyproject.toml only
+# exists for tooling (semantic-release config), not as a PyPI package.
+version = "0.0.0"
+description = "Home Assistant integration: Hermes Agent as a conversation agent for Assist."
+requires-python = ">=3.13"
+
+[tool.semantic_release]
+version_variables = [
+    "custom_components/hermes_conversation/manifest.json:version",
+]
+branch = "main"
+build_command = ""
+commit_message = "chore(release): v{version} [skip ci]"
+upload_to_release = true
+
+[tool.semantic_release.changelog]
+exclude_commit_patterns = ["^chore\\(release\\):", "^Merge"]
+
+[tool.semantic_release.commit_parser_options]
+# Standard Conventional Commits — feat → minor, fix/perf → patch,
+# BREAKING CHANGE: → major
+allowed_tags = [
+    "feat", "fix", "perf", "refactor", "docs",
+    "style", "test", "chore", "ci", "build",
+]
+minor_tags = ["feat"]
+patch_tags = ["fix", "perf"]

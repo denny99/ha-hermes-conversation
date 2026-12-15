@@ -1,0 +1,36 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Hermes Agent",
+        "description": "URL and API key of the Hermes API (API_SERVER_KEY from the Hermes .env).",
+        "data": {
+          "url": "URL",
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Hermes is not reachable at this URL.",
+      "invalid_auth": "The API key was rejected.",
+      "unknown": "Unexpected response from Hermes, see the log."
+    },
+    "abort": {
+      "already_configured": "This Hermes instance is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Hermes options",
+        "data": {
+          "timeout": "Maximum run time (including background)",
+          "extra_instructions": "Additional voice instructions",
+          "handoff_seconds": "Hand off to the phone when Hermes is silent this long",
+          "notify_service": "Phone target (notify service, e.g. a group of phones)",
+          "reasoning_effort": "Reasoning effort for simple requests (research at least medium, stories high)"
+        }
+      }
+    }
+  }
+}

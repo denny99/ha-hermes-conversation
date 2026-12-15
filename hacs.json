@@ -1,0 +1,6 @@
+{
+  "name": "Hermes Conversation",
+  "render_readme": true,
+  "homeassistant": "2025.10.0",
+  "zip_release": false
+}
